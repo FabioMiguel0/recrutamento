@@ -1,7 +1,0 @@
-INSERT INTO users (name, email, password, role)
-VALUES (
-  'Administrador',
-  'admin@darcan.com',
-  'HASH_AQUI',
-  'admin'
-);
