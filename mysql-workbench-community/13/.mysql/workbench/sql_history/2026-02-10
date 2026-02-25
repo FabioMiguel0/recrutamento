@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ENTRY timestamp='20:44:37'>SHOW DATABASES</ENTRY>
+<ENTRY timestamp='~'>USE recrutamento_darcan</ENTRY>
+<ENTRY timestamp='~'>SHOW TABLES</ENTRY>
+<ENTRY timestamp='20:50:37'>USE recrutamento_darcan</ENTRY>
+<ENTRY timestamp='20:50:38'>SELECT DATABASE()</ENTRY>
+<ENTRY timestamp='20:56:16'>SHOW TABLES FROM recrutamento_darcan</ENTRY>
+<ENTRY timestamp='20:57:29'>SELECT table_name &#x0A;FROM information_schema.tables&#x0A;WHERE table_schema = 'recrutamento_darcan'</ENTRY>
+<ENTRY timestamp='21:57:37'>DROP DATABASE IF EXISTS recrutamento_darcan</ENTRY>
+<ENTRY timestamp='~'>CREATE DATABASE recrutamento_darcan&#x0A;CHARACTER SET utf8mb4&#x0A;COLLATE utf8mb4_unicode_ci</ENTRY>
+<ENTRY timestamp='~'>USE recrutamento_darcan</ENTRY>
+<ENTRY timestamp='21:59:18'>CREATE TABLE roles (&#x0A;    id INT AUTO_INCREMENT PRIMARY KEY,&#x0A;    name VARCHAR(50) NOT NULL UNIQUE&#x0A;)</ENTRY>
+<ENTRY timestamp='22:00:17'>INSERT INTO roles (name) VALUES&#x0A;('ADMIN'),&#x0A;('GESTOR'),&#x0A;('CANDIDATO')</ENTRY>
+<ENTRY timestamp='22:13:06'>CREATE TABLE users (&#x0A;    id INT AUTO_INCREMENT PRIMARY KEY,&#x0A;    name VARCHAR(30) NOT NULL,&#x0A;    email VARCHAR(30) NOT NULL UNIQUE,&#x0A;    password VARCHAR(8) NOT NULL,&#x0A;    role_id INT NOT NULL,&#x0A;    is_active BOOLEAN DEFAULT TRUE,&#x0A;    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,&#x0A;    FOREIGN KEY (role_id) REFERENCES roles(id)&#x0A;)</ENTRY>
+<ENTRY timestamp='22:15:04'>INSERT INTO users (name, email, password, role_id)&#x0A;VALUES (&#x0A;    'Administrador',&#x0A;    'admin@darcan.com',&#x0A;    'TEMP_PASSWORD',&#x0A;    1&#x0A;)</ENTRY>
+<ENTRY timestamp='22:15:09'>~</ENTRY>
+<ENTRY timestamp='22:15:13'>~</ENTRY>
+<ENTRY timestamp='22:16:34'>CREATE TABLE jobs (&#x0A;    id INT AUTO_INCREMENT PRIMARY KEY,&#x0A;    title VARCHAR(50) NOT NULL,&#x0A;    description TEXT NOT NULL,&#x0A;    created_by INT NOT NULL,&#x0A;    is_active BOOLEAN DEFAULT TRUE,&#x0A;    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,&#x0A;    FOREIGN KEY (created_by) REFERENCES users(id)&#x0A;)</ENTRY>
+<ENTRY timestamp='22:17:35'>CREATE TABLE applications (&#x0A;    id INT AUTO_INCREMENT PRIMARY KEY,&#x0A;    candidate_id INT NOT NULL,&#x0A;    job_id INT NOT NULL,&#x0A;    status ENUM('submetida', 'em_analise', 'aprovada', 'rejeitada') DEFAULT 'submetida',&#x0A;    reviewed_by INT NULL,&#x0A;    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,&#x0A;    FOREIGN KEY (candidate_id) REFERENCES users(id),&#x0A;    FOREIGN KEY (job_id) REFERENCES jobs(id),&#x0A;    FOREIGN KEY (reviewed_by) REFERENCES users(id),&#x0A;    UNIQUE (candidate_id, job_id)&#x0A;)</ENTRY>
+<ENTRY timestamp='22:19:32'>SHOW TABLES</ENTRY>
+<ENTRY timestamp='22:21:24'>SELECT * FROM roles</ENTRY>
+<ENTRY timestamp='~'>SELECT id, name, email, role_id FROM users</ENTRY>

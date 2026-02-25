@@ -1,0 +1,2 @@
+SELECT * FROM roles;
+SELECT id, name, email, role_id FROM users;

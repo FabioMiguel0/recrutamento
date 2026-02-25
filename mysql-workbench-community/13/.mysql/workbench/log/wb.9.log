@@ -1,0 +1,55 @@
+15:07:13 [INF][   WBContext UI]: Initializing workbench context UI with these values:
+	base dir: /snap/mysql-workbench-community/13/usr/share/mysql-workbench
+	plugin path: /snap/mysql-workbench-community/13/usr/lib/mysql-workbench/plugins
+	struct path: /snap/mysql-workbench-community/13/usr/share/mysql-workbench/grt
+	module path: /snap/mysql-workbench-community/13/usr/lib/mysql-workbench/modules
+	library path: /snap/mysql-workbench-community/13/usr/share/mysql-workbench/libraries
+	user data dir: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench
+	open at start: 
+	open type: 
+	run at startup: 
+	run type: 
+	Force SW rendering: No
+	Force OpenGL: No
+	quit when done: No
+15:07:13 [INF][      WBContext]: WbContext::init
+15:07:15 [INF][            WBA]: Looking for extension modules for WBA...
+15:07:15 [INF][            WBA]: 0 extension modules found
+15:07:15 [WRN][            grt]: Duplicate plugin name wb.tools.cmdlineClient	There is more than one plugin with the name wb.tools.cmdlineClient (in PyWbUtils and PyWbUtils).
+15:07:15 [WRN][            grt]: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench/connections.xml:26: link 'e3df9130-078c-11f1-9311-f0d5bf283eb2' <object GrtObject> key=owner could not be resolved
+15:07:15 [WRN][            grt]: Duplicate plugin name wb.tools.cmdlineClient	There is more than one plugin with the name wb.tools.cmdlineClient (in PyWbUtils and PyWbUtils).
+15:07:16 [INF][      WBContext]: System info:
+ 	MySQL Workbench Community (GPL) for Linux/Unix version 8.0.36 CE build 3737333 (64 bit)
+	Configuration Directory: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench
+	Data Directory: /snap/mysql-workbench-community/13/usr/share/mysql-workbench
+	Cairo Version: 1.16.0
+	OS: Ubuntu 22.04 x86_64
+	CPU: 4x Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz (2900.425MHz) - 7.61GiB RAM
+No video adapter info available
+	Distribution: Ubuntu 22.04
+
+	Fips mode enabled: no
+
+15:07:26 [ERR][SQL Editor Form]: SqlEditorForm: exception in do_connect method: Exception: Access denied for user 'root'@'localhost'
+15:07:26 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'root'@'localhost'
+15:07:26 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'root'@'localhost'
+15:07:26 [ERR][    WQE backend]: Got an exception during connection: Access denied for user 'root'@'localhost'
+15:07:26 [ERR][SQL Editor Form]: SQL editor could not be connected: Access denied for user 'root'@'localhost'
+15:07:26 [ERR][SQL Editor Form]: Your connection attempt failed for user 'root' to the MySQL server at localhost:3306:
+  Access denied for user 'root'@'localhost'
+
+Please:
+1 Check that MySQL is running on address localhost
+2 Check that MySQL is reachable on port 3306 (note: 3306 is the default, but this can be changed)
+3 Check the user root has rights to connect to localhost from your address (MySQL rights define what clients can connect to the server and from which machines) 
+4 Make sure you are both providing a password if needed and using the correct password for localhost connecting from the host address you're connecting from
+15:07:30 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'app_user'@'localhost' (using password: YES)
+15:07:30 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'app_user'@'localhost' (using password: YES)
+15:07:30 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'app_user'@'localhost' (using password: YES)
+15:07:30 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'app_user'@'localhost' (using password: YES)
+15:07:43 [WRN][               ]: atk-bridge: get_device_events_reply: unknown signature
+15:12:39 [INF][    WQE backend]: User cancelled connection
+15:12:39 [INF][      WBContext]: Connection to Recrutamento cancelled by user: Cancelled
+11:26:54 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'app_user'@'localhost' (using password: NO)
+11:26:54 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'app_user'@'localhost' (using password: NO)
+11:32:45 [INF][SQL Editor Form]: Opened connection 'Recrutamento' to (Ubuntu) version 8.0.45-0ubuntu0.24.04.1

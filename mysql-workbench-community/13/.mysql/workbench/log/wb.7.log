@@ -1,0 +1,37 @@
+13:02:41 [INF][   WBContext UI]: Initializing workbench context UI with these values:
+	base dir: /snap/mysql-workbench-community/13/usr/share/mysql-workbench
+	plugin path: /snap/mysql-workbench-community/13/usr/lib/mysql-workbench/plugins
+	struct path: /snap/mysql-workbench-community/13/usr/share/mysql-workbench/grt
+	module path: /snap/mysql-workbench-community/13/usr/lib/mysql-workbench/modules
+	library path: /snap/mysql-workbench-community/13/usr/share/mysql-workbench/libraries
+	user data dir: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench
+	open at start: 
+	open type: 
+	run at startup: 
+	run type: 
+	Force SW rendering: No
+	Force OpenGL: No
+	quit when done: No
+13:02:41 [INF][      WBContext]: WbContext::init
+13:02:48 [INF][            WBA]: Looking for extension modules for WBA...
+13:02:48 [INF][            WBA]: 0 extension modules found
+13:02:49 [WRN][            grt]: Duplicate plugin name wb.tools.cmdlineClient	There is more than one plugin with the name wb.tools.cmdlineClient (in PyWbUtils and PyWbUtils).
+13:02:49 [WRN][            grt]: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench/connections.xml:26: link 'd087bad2-0b2c-11f1-9311-f0d5bf283eb2' <object GrtObject> key=owner could not be resolved
+13:02:49 [WRN][            grt]: Duplicate plugin name wb.tools.cmdlineClient	There is more than one plugin with the name wb.tools.cmdlineClient (in PyWbUtils and PyWbUtils).
+13:02:51 [INF][      WBContext]: System info:
+ 	MySQL Workbench Community (GPL) for Linux/Unix version 8.0.36 CE build 3737333 (64 bit)
+	Configuration Directory: /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench
+	Data Directory: /snap/mysql-workbench-community/13/usr/share/mysql-workbench
+	Cairo Version: 1.16.0
+	OS: Ubuntu 22.04 x86_64
+	CPU: 4x Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz (799.999MHz) - 7.61GiB RAM
+No video adapter info available
+	Distribution: Ubuntu 22.04
+
+	Fips mode enabled: no
+
+13:02:51 [INF][    WQE backend]: Found auto-save workspace /home/fabio_miguel/snap/mysql-workbench-community/13/.mysql/workbench/sql_workspaces/Recrutamento-1.autosave
+13:03:28 [WRN][               ]: atk-bridge: get_device_events_reply: unknown signature
+13:03:29 [ERR][  GRTDispatcher]: exception in grt execute_task, continuing: Exception: Access denied for user 'app_user'@'localhost' (using password: NO)
+13:03:29 [ERR][  GRTDispatcher]: worker: task 'execute sql queries' has failed with error:.Access denied for user 'app_user'@'localhost' (using password: NO)
+13:04:24 [INF][SQL Editor Form]: Opened connection 'Recrutamento' to (Ubuntu) version 8.0.45-0ubuntu0.24.04.1

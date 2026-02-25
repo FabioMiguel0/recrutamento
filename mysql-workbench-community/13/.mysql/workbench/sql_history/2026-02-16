@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ENTRY timestamp='13:53:21'>SELECT * FROM recrutamento_darcan.activity_logs</ENTRY>
+<ENTRY timestamp='13:53:33'>SELECT * FROM recrutamento_darcan.applications</ENTRY>
+<ENTRY timestamp='13:53:53'>SELECT * FROM recrutamento_darcan.jobs</ENTRY>
+<ENTRY timestamp='14:08:33'>SELECT * FROM recrutamento_darcan.users</ENTRY>

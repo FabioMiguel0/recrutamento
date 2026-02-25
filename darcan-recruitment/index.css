@@ -1,0 +1,39 @@
+/* CSS global da aplicação (estilos base para o HTML) */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.bg-light-green {
+  background-color: #f0fdf4;
+}
+
+.border-light-green {
+  border-color: #bbf7d0;
+}
+
+.text-light-green {
+  color: #166534;
+}
+
+/* Scrollbar customizado */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #dcfce7;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #bbf7d0;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #dcfce7 transparent;
+}
